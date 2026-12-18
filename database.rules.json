@@ -1,0 +1,15 @@
+{
+  "rules": {
+    "rooms": {
+      "$room": {
+        ".read": true,
+        ".write": true,
+        "photos": {
+          "$pid": {
+            ".validate": "newData.isString() && newData.val().length < 300000"
+          }
+        }
+      }
+    }
+  }
+}
